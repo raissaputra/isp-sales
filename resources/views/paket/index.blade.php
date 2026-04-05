@@ -3,6 +3,14 @@
 @section('content')
 <h2>Daftar Paket Internet</h2>
 <hr>
+{{-- Di sesi 3 flash message di ganti dengan sweet alert2 --}}
+{{-- @if (session('sukses'))
+<div class="alert alert-success">
+    {{ session('sukses') }}
+</div>
+@endif --}}
+
+<a href="/paket/tambah" class="btn btn-primary mb-3">+ Tambah Paket Baru</a>
 
 <div class="row">
     @foreach ($dataPaket as $paket)
